@@ -1,4 +1,4 @@
-<img width="1485" height="570" alt="image" src="https://github.com/user-attachments/assets/4c886103-476d-438c-a8b4-454619cccc60" /># Rafi Marcelo: FOOP Portfolio
+# Rafi Marcelo: FOOP Portfolio
 > A Compilation of Java programming files in FOOP
 
 ---
