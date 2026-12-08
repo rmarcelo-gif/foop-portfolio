@@ -41,6 +41,8 @@
 | 02 - Control Structures | [`Marcelo_Workout.java`](./02-Control-Structures/Marcelo_Workout.java) | Counts workout repetitions per set and total reps using nested loops |
 | 03 - Methods and Arrays | [`Marcelo_ArrayHandsOn.java`](./03-Methods-and-Arrays/Marcelo_ArrayHandsOn.java) | Stores five favorite numbers in an array and prints them using a loop |
 | 03 - Methods and Arrays | [`Marcelo_GradeClass.java`](./03-Methods-and-Arrays/Marcelo_GradeClass.java) | Counts passing and failing grades from user input |
+| 04 - Classes and Objects | [`CoopItem.java`](./04-Classes-and-Objects/CoopItem.java) | Blueprint class for school coop items with encapsulation and validation |
+| 04 - Classes and Objects | [`Main.java`](./04-Classes-and-Objects/Main.java) | Driver program demonstrating `CoopItem` instantiation and price updates |
 
 
 ---
@@ -61,3 +63,8 @@
 * **What I learned:** I learned how to declare and initialize one-dimensional arrays, store user inputs by index using `for` loops, and process collections of values cleanly.
 * **What was hard and what helped:** Keeping track of zero-based array indexing (`0` to `length - 1`) without causing an `ArrayIndexOutOfBoundsException` took careful attention at first. Typing out the loop bounds on paper and testing with example inputs helped make array traversal straightforward.
 * **My best program:** [`Marcelo_ArrayHandsOn.java`](./03-Methods-and-Arrays/Marcelo_ArrayHandsOn.java) — It demonstrates clean array creation, input collection, and formatted loop output.
+
+### Classes and Objects
+* **What I learned:** I learned how to make custom classes with `private` attributes, write configurable constructors, and use getters and setters with input validation to protect object data.
+* **What was hard and what helped:** Understanding how two separate `.java` files `CoopItem.java` and `Main.java` communicate through object instantiation and method calls took practice at first. Tracing how `this` refers to the current object's fields helped make constructors and setters clear.
+* **My best program:** [`CoopItem.java`](./04-Classes-and-Objects/CoopItem.java) — It models a real-world school cooperative item with clean encapsulation, validated price updates, and formatted output.
