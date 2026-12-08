@@ -1,4 +1,4 @@
-# Rafi Marcelo: FOOP Portfolio
+<img width="1485" height="570" alt="image" src="https://github.com/user-attachments/assets/4c886103-476d-438c-a8b4-454619cccc60" /># Rafi Marcelo: FOOP Portfolio
 > A Compilation of Java programming files in FOOP
 
 ---
@@ -24,6 +24,22 @@
 | 01 - Java Basics | [`Marcelo_BMI.java`](./01-Java-Basics/Marcelo_BMI.java) | Computes Body Mass Index and checks normal range |
 | 01 - Java Basics | [`Marcelo_Shirt.java`](./01-Java-Basics/Marcelo_Shirt.java) | Calculates shirt packs, loose shirts, total cost, and balance |
 | 01 - Java Basics | [`Marcelo_Samal.java`](./01-Java-Basics/Marcelo_Samal.java) | Computes day trip expenses and budget status for Samal Island |
+| 02 - Control Structures | [`Marcelo_Jeepney.java`](./02-Control-Structures/Marcelo_Jeepney.java) | Displays jeepney route, minimum fare, and seating capacity |
+| 02 - Control Structures | [`Marcelo_Allowance.java`](./02-Control-Structures/Marcelo_Allowance.java) | Calculates daily school allowance from weekly allowance |
+| 02 - Control Structures | [`Marcelo_Change.java`](./02-Control-Structures/Marcelo_Change.java) | Computes total purchase cost and customer change |
+| 02 - Control Structures | [`Marcelo_PassFail.java`](./02-Control-Structures/Marcelo_PassFail.java) | Evaluates passing or failing remarks using `if-else` |
+| 02 - Control Structures | [`Marcelo_Discount.java`](./02-Control-Structures/Marcelo_Discount.java) | Applies 20% fare discount based on passenger type |
+| 02 - Control Structures | [`Marcelo_ReportCard.java`](./02-Control-Structures/Marcelo_ReportCard.java) | Evaluates quarter average, DepEd descriptor, and academic honors |
+| 02 - Control Structures | [`Marcelo_LibraryFine.java`](./02-Control-Structures/Marcelo_LibraryFine.java) | Computes overdue library fines and borrowing status |
+| 02 - Control Structures | [`Marcelo_MealOrder.java`](./02-Control-Structures/Marcelo_MealOrder.java) | Processes canteen meal selection and total cost using `switch` |
+| 02 - Control Structures | [`Marcelo_StepTracker.java`](./02-Control-Structures/Marcelo_StepTracker.java) | Tracks daily steps, average steps, and 10,000-step goal days |
+| 02 - Control Structures | [`Marcelo_TuronSales.java`](./02-Control-Structures/Marcelo_TuronSales.java) | Tracks daily turon sales, revenue, average, and sold-out days |
+| 02 - Control Structures | [`Marcelo_SavingsGoal.java`](./02-Control-Structures/Marcelo_SavingsGoal.java) | Calculates weeks needed to reach a savings goal using `while` |
+| 02 - Control Structures | [`Marcelo_EWallet.java`](./02-Control-Structures/Marcelo_EWallet.java) | Menu-driven E-Wallet with cash-in, payment, and balance inquiry |
+| 02 - Control Structures | [`Marcelo_SeatPlan.java`](./02-Control-Structures/Marcelo_SeatPlan.java) | Generates a numbered classroom seat plan using nested loops |
+| 02 - Control Structures | [`Marcelo_Condo.java`](./02-Control-Structures/Marcelo_Condo.java) | Lists condo unit numbers across floors while skipping floor 13 |
+| 02 - Control Structures | [`Marcelo_Workout.java`](./02-Control-Structures/Marcelo_Workout.java) | Counts workout repetitions per set and total reps using nested loops |
+
 
 ---
 
@@ -33,3 +49,8 @@
 * **What I learned:** I learned how to declare variables with data types such as `String`, `int` and `double` and also accept user input with `Scanner`.
 * **What was hard and what helped:** Getting the exact spacing and decimal formatting in `Marcelo_Samal.java` and `Marcelo_Shirt.java` was tricky at first, especially when handling `sc.nextLine()` after `nextInt()` in the program process. Checking different inputs and format specifiers like `%s` and `%.2f` helped me solve it.
 * **My best program:** [`Marcelo_Samal.java`](./01-Java-Basics/Marcelo_Samal.java) — It combines user input, constants, arithmetic calculations, time conversion, and aligned table formatting in one practical program.
+
+### Control Structures
+* **What I learned:** I learned how to control program flow using `if-else` and `switch` statements for decision-making, as well as `for`, `while`, and nested loops for repeating tasks and generating organized patterns.
+* **What was hard and what helped:** Making nested loops in `Marcelo_SeatPlan.java`, `Marcelo_Condo.java`, and `Marcelo_Workout.java` along with control loop conditions and `break`/`continue` statements in `Marcelo_EWallet.java` was challenging at first. Outlining the outer and inner loop counters step by step helped me get the exact row and column outputs.
+* **My best program:** [`Marcelo_EWallet.java`](./02-Control-Structures/Marcelo_EWallet.java) — It combines a `while` loop, a `switch` menu, conditional balance validation, and formatted currency output in an interactive program.
