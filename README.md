@@ -43,6 +43,9 @@
 | 03 - Methods and Arrays | [`Marcelo_GradeClass.java`](./03-Methods-and-Arrays/Marcelo_GradeClass.java) | Counts passing and failing grades from user input |
 | 04 - Classes and Objects | [`CoopItem.java`](./04-Classes-and-Objects/CoopItem.java) | Blueprint class for school coop items with encapsulation and validation |
 | 04 - Classes and Objects | [`Main.java`](./04-Classes-and-Objects/Main.java) | Driver program demonstrating `CoopItem` instantiation and price updates |
+| 05 - Inheritance | [`CoopItem.java`](./05-Inheritance/CoopItem.java) | Superclass defining shared coop item name, price, and display logic |
+| 05 - Inheritance | [`Uniform.java`](./05-Inheritance/Uniform.java) | Subclass extending `CoopItem` with size validation (`S`, `M`, `L`, `XL`) |
+| 05 - Inheritance | [`Book.java`](./05-Inheritance/Book.java) | Subclass extending `CoopItem` with an `author` field and overridden `showInfo()` |
 
 
 ---
@@ -68,3 +71,13 @@
 * **What I learned:** I learned how to make custom classes with `private` attributes, write configurable constructors, and use getters and setters with input validation to protect object data.
 * **What was hard and what helped:** Understanding how two separate `.java` files `CoopItem.java` and `Main.java` communicate through object instantiation and method calls took practice at first. Tracing how `this` refers to the current object's fields helped make constructors and setters clear.
 * **My best program:** [`CoopItem.java`](./04-Classes-and-Objects/CoopItem.java) — It models a real-world school cooperative item with clean encapsulation, validated price updates, and formatted output.
+
+### Inheritance
+* **What I learned:** I learned how subclasses uses attributes and methods from a superclass using `extends`, how `super()` starts parent fields, and how `@Override` customizes inherited behavior appropriately.
+* **What was hard and what helped:** Writing multiple conditions, string validation in `Uniform.setSize()` and matching exact error output strings required careful attention to syntax and curly braces. Breaking each class into its own file and reusing `super.showInfo()` kept the code organized and easy to debug.
+* **My best program:** [`Uniform.java`](./05-Inheritance/Uniform.java) — It builds directly on `CoopItem` while enforcing valid size rules and overriding `showInfo()` cleanly.
+
+---
+
+## Final Reflection: Did Pre-CS help me choose my college course?
+Yes, taking Fundamentals of Object-Oriented Programming in Pre-CS gave me realistic hands-on experience with how software and problem-solving actually work in computing courses. Building programs step by step—from basic console output and loops to arrays, encapsulated classes, and inheritance—helped me see how larger systems are structured and debugged. Even though a computing course is not my number one choice—especially given the challenges of handling errors, tracing code sequences, and figuring out how the code produces the exact output—this experience still gave me a clearer understanding of what programming involves and helped me make a more informed decision about my college path.
