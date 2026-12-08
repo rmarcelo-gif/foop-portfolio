@@ -39,6 +39,8 @@
 | 02 - Control Structures | [`Marcelo_SeatPlan.java`](./02-Control-Structures/Marcelo_SeatPlan.java) | Generates a numbered classroom seat plan using nested loops |
 | 02 - Control Structures | [`Marcelo_Condo.java`](./02-Control-Structures/Marcelo_Condo.java) | Lists condo unit numbers across floors while skipping floor 13 |
 | 02 - Control Structures | [`Marcelo_Workout.java`](./02-Control-Structures/Marcelo_Workout.java) | Counts workout repetitions per set and total reps using nested loops |
+| 03 - Methods and Arrays | [`Marcelo_ArrayHandsOn.java`](./03-Methods-and-Arrays/Marcelo_ArrayHandsOn.java) | Stores five favorite numbers in an array and prints them using a loop |
+| 03 - Methods and Arrays | [`Marcelo_GradeClass.java`](./03-Methods-and-Arrays/Marcelo_GradeClass.java) | Counts passing and failing grades from user input |
 
 
 ---
@@ -54,3 +56,8 @@
 * **What I learned:** I learned how to control program flow using `if-else` and `switch` statements for decision-making, as well as `for`, `while`, and nested loops for repeating tasks and generating organized patterns.
 * **What was hard and what helped:** Making nested loops in `Marcelo_SeatPlan.java`, `Marcelo_Condo.java`, and `Marcelo_Workout.java` along with control loop conditions and `break`/`continue` statements in `Marcelo_EWallet.java` was challenging at first. Outlining the outer and inner loop counters step by step helped me get the exact row and column outputs.
 * **My best program:** [`Marcelo_EWallet.java`](./02-Control-Structures/Marcelo_EWallet.java) — It combines a `while` loop, a `switch` menu, conditional balance validation, and formatted currency output in an interactive program.
+
+### Methods and Arrays
+* **What I learned:** I learned how to declare and initialize one-dimensional arrays, store user inputs by index using `for` loops, and process collections of values cleanly.
+* **What was hard and what helped:** Keeping track of zero-based array indexing (`0` to `length - 1`) without causing an `ArrayIndexOutOfBoundsException` took careful attention at first. Typing out the loop bounds on paper and testing with example inputs helped make array traversal straightforward.
+* **My best program:** [`Marcelo_ArrayHandsOn.java`](./03-Methods-and-Arrays/Marcelo_ArrayHandsOn.java) — It demonstrates clean array creation, input collection, and formatted loop output.
